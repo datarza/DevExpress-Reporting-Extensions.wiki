@@ -10,4 +10,4 @@ There are extensions for report's controls, for reports parameters and extension
 
 ### Decoration Helpers
 
-Decoration Helpers are the basis for generating the reports. These features implement base hierarchy classes and default classes related to the report's bands. Also, the default classes can be overridden with additional functionality.
+Decoration Helpers are the basis for generating the reports. These features implement base hierarchy classes and default classes related to the report's bands. Base classes can be used for implement own design. The default classes can be overridden with additional functionality. Also, there are classes for add calculation in summary of group footer bands.
