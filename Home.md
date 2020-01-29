@@ -9,3 +9,5 @@ In addition, there is a class in the main namespace of library, called `ReportCo
 There are extensions for report's controls, for reports parameters and extensions for add Decoration Helpers into report. All extensions features are stored in `Extensions` folder and are divided into sub-folders.
 
 ### Decoration Helpers
+
+Decoration Helpers are the basis for generating the reports. These features implement base hierarchy classes and default classes related to the report's bands. Also, the default classes can be overridden with additional functionality.
