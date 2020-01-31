@@ -1,1 +1,0 @@
-The class in the main namespace of library, called ReportConstants, keeps the defaults and can be used for setting the operational values dependent for all reports, like paper size, orientation and formatting strings.
