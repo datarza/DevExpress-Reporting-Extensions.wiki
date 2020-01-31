@@ -4,7 +4,11 @@ The library presents the two large groups of features: `Extensions` and `Decorat
 
 ### Extensions
 
-There are extensions for report's controls, for report's parameters and extensions for add Decoration Helpers into report. All extensions are stored in the `Extensions` folder and are divided into sub-folders.
+Extensions add new features to the XtraReport and XRControl classes. Also, these extensions add features such as creating the borders, alignment the content and formatting the values on XRControls. 
+
+There are extensions for report's controls, for report's parameters and extensions for add Decoration Helpers into report. 
+
+All extensions are stored in the `Extensions` folder and are divided into sub-folders.
 
 Placed in /Extensions folder
 
