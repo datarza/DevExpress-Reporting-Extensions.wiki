@@ -6,10 +6,16 @@ The library presents the two large groups of features: `Extensions` and `Decorat
 
 There are extensions for report's controls, for report's parameters and extensions for add Decoration Helpers into report. All extensions are stored in the `Extensions` folder and are divided into sub-folders.
 
+Placed in /Extensions folder
+
 ### Decoration Helpers
 
 `Decoration Helpers` are the basis for generating the reports. These features implement base class hierarchy and the default classes related to the report's bands. Base classes can be used for implement own design. The default classes can be overridden with additional functionality. Also, there are classes for add calculation on the summary of group footer bands.
 
+Placed in /DecorationHelpers folder
+
 ### Report constants and default values
 
-The class in the main namespace of library, called ReportConstants, keeps the defaults and can be used for setting the operational values dependent for all reports, like the default paper size, orientation and formatting strings.
+The special static class, that keeps the default values, can be used for setting the operational values dependent for all reports, like the default paper size, orientation and formatting strings.
+
+Placed in /ReportConstants.cs file
