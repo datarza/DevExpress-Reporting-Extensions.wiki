@@ -9,3 +9,7 @@ There are extensions for report's controls, for report's parameters and extensio
 ### Decoration Helpers
 
 `Decoration Helpers` are the basis for generating the reports. These features implement base class hierarchy and the default classes related to the report's bands. Base classes can be used for implement own design. The default classes can be overridden with additional functionality. Also, there are classes for add calculation on the summary of group footer bands.
+
+### Report constants and Default values
+
+The class in the main namespace of library, called ReportConstants, keeps the defaults and can be used for setting the operational values dependent for all reports, like the default paper size, orientation and formatting strings.
