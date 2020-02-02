@@ -8,11 +8,11 @@ Extensions add new features to the XtraReport and XRControl classes. Also, these
 
 All extensions are stored in the `Extensions` folder and are divided into sub-folders.
 
-### Decoration Helpers
+### Report Helpers
 
-`Decoration Helpers` are the basis for generating the reports. These features implement base class hierarchy and the default classes related to the report's bands. Base classes can be used for implement own design. The default classes can be overridden with additional functionality. Also, there are classes for add calculation on the summary of group footer bands.
+`Report Helpers` are the basis for generating the reports. These features implement base class hierarchy and the default classes related to the report's bands. Base classes can be used for implement own design. The default classes can be overridden with additional functionality. Also, there are classes for add calculation on the summary of group footer bands.
 
-Placed in /DecorationHelpers folder
+Placed in /ReportHelpers folder
 
 ### Report constants and default values
 
