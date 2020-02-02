@@ -1,10 +1,10 @@
 ### Introduction
 
-The library presents the two large groups of features: `Extensions` and `Decoration Helpers`. Features from the first group extend the DevExpress classes with additional functions. Decoration Helpers are convenient for creating reports and can be used instead of DevExpress Report Designer.
+The library presents the two large groups of features: `Extensions` and `Report Helpers`. Features from the first group extend the DevExpress classes with additional functions. Report Helpers are convenient for creating reports and can be used instead of DevExpress Report Designer.
 
 ### Extensions
 
-Extensions add new features to the XtraReport and XRControl classes. Also, these extensions add features such as creating the borders, alignment the content and formatting the values on XRControls. In additional, there are extensions for manipulation the report parameters and extensions for add Decoration Helpers into report. 
+`Extensions` add new features to the XtraReport and XRControl classes. Also, these extensions add features such as creating the borders, alignment the content and formatting the values on XRControls. In additional, there are extensions for manipulation the report parameters and extensions for add `Report Helpers` into report. 
 
 All extensions are stored in the `Extensions` folder and are divided into sub-folders.
 
